@@ -2,3 +2,10 @@
 Arkmimo EXT é um cheat externo de cs2 que contém diversas funções de trapaças do jogo, incluindo Wallhack, Aimbot, Skin changer e entre outros.
 
 ![Arkmimo EXT](https://raw.githubusercontent.com/Dirtymonkey777/Arkmimo-EXT---CHEAT-EXTERNO-DE-CS2/refs/heads/main/Arkmimo%20EXT%20-%20logobanner.png)
+
+
+<p align="center">
+  <a href="https://github.com/Dirtymonkey777/Arkmimo-EXT---CHEAT-EXTERNO-DE-CS2/releases">
+    <img src="https://img.shields.io/badge/Vers%C3%B5es%20para%20download-238636?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
