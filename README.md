@@ -12,3 +12,7 @@ Modo de uso : Você deve iniciar primeiro o Cs2, no modo de tela cheia em janela
     <img src="https://img.shields.io/badge/Vers%C3%B5es%20para%20download-238636?style=for-the-badge&logo=github&logoColor=white" height="45">
   </a>
 </p>
+
+<a href="https://youtu.be/nt9sGEl99dY">
+  <img src="https://github.com/Dirtymonkey777/Arkmimo-EXT---CHEAT-EXTERNO-DE-CS2/blob/main/tutorial%20capa.png?raw=true" width="700">
+</a>
