@@ -13,6 +13,9 @@ Modo de uso : Você deve iniciar primeiro o Cs2, no modo de tela cheia em janela
   </a>
 </p>
 
-<a href="https://youtu.be/nt9sGEl99dY">
-  <img src="tutorial-button.svg" width="226" height="30" alt="Tutorial em vídeo">
-</a>
+
+<p align="center">
+  <a href="https://youtu.be/nt9sGEl99dY">
+    <img src="https://img.shields.io/badge/Tutorial%20em%20v%C3%ADdeo-E87924?style=for-the-badge&logo=googleplay&logoColor=white" height="45">
+  </a>
+</p>
