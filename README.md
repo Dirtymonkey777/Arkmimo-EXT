@@ -13,6 +13,23 @@ Modo de uso : Você deve iniciar primeiro o Cs2, no modo de tela cheia em janela
   </a>
 </p>
 
-<a href="https://youtu.be/nt9sGEl99dY">
-  <img src="https://github.com/Dirtymonkey777/Arkmimo-EXT---CHEAT-EXTERNO-DE-CS2/blob/main/tutorial%20capa.png?raw=true" width="700">
+```html
+<a href="https://youtu.be/nt9sGEl99dY" style="
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 226px;
+  height: 30px;
+  background-color: #e87924;
+  color: white;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+">
+  <span style="font-size: 13px;">▶</span>
+  TUTORIAL EM VÍDEO
 </a>
+```
