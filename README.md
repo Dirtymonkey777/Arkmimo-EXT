@@ -8,7 +8,7 @@ Arkmimo EXT é um cheat externo de CS2 que contém diversas funções de trapaç
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dirtymonkey777/Arkmimo-EXT---CHEAT-EXTERNO-DE-CS2/refs/heads/main/Arkmimo%20EXT%20-%20logobanner.png" width="100%">
+  <img src="https://github.com/Dirtymonkey777/Arkmimo-EXT/blob/main/Arkmimo%20EXT%20-%20logobannerbydirty.png?raw=true" width="100%">
 </p>
 
 <p align="center">
